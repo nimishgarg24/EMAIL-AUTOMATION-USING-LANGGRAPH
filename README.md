@@ -61,7 +61,7 @@ Move to processed_agent_inbox
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/email-agent-project.git
+git clone https://github.com/nimishgarg24/EMAIL-AUTOMATION-USING-LANGGRAPH.git
 cd email-agent-project
 ```
 
